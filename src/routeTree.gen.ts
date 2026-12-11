@@ -29,7 +29,6 @@ import { Route as ReportsRouteImport } from './routes/reports'
 import { Route as SimulatorRouteImport } from './routes/simulator'
 import { Route as StgnnRouteImport } from './routes/stgnn'
 import { Route as SurveillanceRouteImport } from './routes/surveillance'
-import { Route as TransformerRouteImport } from './routes/transformer'
 import { Route as WaterQualityRouteImport } from './routes/water-quality'
 
 const IndexRoute = IndexRouteImport.update({
@@ -132,11 +131,6 @@ const SurveillanceRoute = SurveillanceRouteImport.update({
   path: '/surveillance',
   getParentRoute: () => rootRouteImport,
 } as any)
-const TransformerRoute = TransformerRouteImport.update({
-  id: '/transformer',
-  path: '/transformer',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const WaterQualityRoute = WaterQualityRouteImport.update({
   id: '/water-quality',
   path: '/water-quality',
@@ -164,7 +158,6 @@ export interface FileRoutesByFullPath {
   '/simulator': typeof SimulatorRoute
   '/stgnn': typeof StgnnRoute
   '/surveillance': typeof SurveillanceRoute
-  '/transformer': typeof TransformerRoute
   '/water-quality': typeof WaterQualityRoute
 }
 export interface FileRoutesByTo {
@@ -188,7 +181,6 @@ export interface FileRoutesByTo {
   '/simulator': typeof SimulatorRoute
   '/stgnn': typeof StgnnRoute
   '/surveillance': typeof SurveillanceRoute
-  '/transformer': typeof TransformerRoute
   '/water-quality': typeof WaterQualityRoute
 }
 export interface FileRoutesById {
@@ -213,7 +205,6 @@ export interface FileRoutesById {
   '/simulator': typeof SimulatorRoute
   '/stgnn': typeof StgnnRoute
   '/surveillance': typeof SurveillanceRoute
-  '/transformer': typeof TransformerRoute
   '/water-quality': typeof WaterQualityRoute
 }
 export interface FileRouteTypes {
@@ -239,7 +230,6 @@ export interface FileRouteTypes {
     | '/simulator'
     | '/stgnn'
     | '/surveillance'
-    | '/transformer'
     | '/water-quality'
   fileRoutesByTo: FileRoutesByTo
   to:
@@ -263,7 +253,6 @@ export interface FileRouteTypes {
     | '/simulator'
     | '/stgnn'
     | '/surveillance'
-    | '/transformer'
     | '/water-quality'
   id:
     | '__root__'
@@ -287,7 +276,6 @@ export interface FileRouteTypes {
     | '/simulator'
     | '/stgnn'
     | '/surveillance'
-    | '/transformer'
     | '/water-quality'
   fileRoutesById: FileRoutesById
 }
@@ -312,7 +300,6 @@ export interface RootRouteChildren {
   SimulatorRoute: typeof SimulatorRoute
   StgnnRoute: typeof StgnnRoute
   SurveillanceRoute: typeof SurveillanceRoute
-  TransformerRoute: typeof TransformerRoute
   WaterQualityRoute: typeof WaterQualityRoute
 }
 
@@ -458,13 +445,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SurveillanceRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/transformer': {
-      id: '/transformer'
-      path: '/transformer'
-      fullPath: '/transformer'
-      preLoaderRoute: typeof TransformerRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/water-quality': {
       id: '/water-quality'
       path: '/water-quality'
@@ -496,7 +476,6 @@ const rootRouteChildren: RootRouteChildren = {
   SimulatorRoute: SimulatorRoute,
   StgnnRoute: StgnnRoute,
   SurveillanceRoute: SurveillanceRoute,
-  TransformerRoute: TransformerRoute,
   WaterQualityRoute: WaterQualityRoute,
 }
 export const routeTree = rootRouteImport

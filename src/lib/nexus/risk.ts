@@ -1,5 +1,5 @@
 // Interpretable baseline risk scorer (logistic, additive log-odds).
-// It stands in for the planned STGNN + Spatio-Temporal Transformer models; see model-adapter.ts.
+// It stands in for the planned STGNN models; see model-adapter.ts.
 import { clamp, round } from "./prng";
 import {
   LATEST, MONTHS, ONI_PROJECTION, RAIN_NORMAL, TMAX_NORMAL, citySeries, monthRef, wardSeriesMap,

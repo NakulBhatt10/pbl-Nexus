@@ -19,7 +19,7 @@
 
 The platform integrates climate data, water quality indicators, disease surveillance, and artificial intelligence to identify potentially high-risk areas and provide early warnings to support preventive public health action.
 
-By combining **Spatio-Temporal Graph Neural Networks (STGNN)** and **Spatio-Temporal Transformers**, NEXUS aims to understand the relationship between Mumbai's geographical regions, changing climate conditions, water availability, and disease patterns.
+By combining **Spatio-Temporal Graph Neural Networks (STGNN)** NEXUS aims to understand the relationship between Mumbai's geographical regions, changing climate conditions, water availability, and disease patterns.
 
 ### 🎯 Our Mission
 
@@ -74,7 +74,6 @@ The platform consists of 22 integrated modules organized into six major categori
 
 ### 3. AI & Predictive Intelligence
 - STGNN Model
-- Spatio-Temporal Transformer
 - AI Risk Prediction
 - Explainable AI
 - Model Performance
@@ -109,16 +108,7 @@ STGNN captures geographical relationships between Mumbai wards.
 - Learns spatial disease-risk patterns.
 - Identifies how environmental changes in one area may relate to neighboring areas.
 
-### 2. Spatio-Temporal Transformer
-
-The Transformer analyzes temporal dependencies in environmental and disease data.
-
-- Identifies historical trends.
-- Learns temporal patterns in rainfall and temperature.
-- Analyzes changing water availability.
-- Supports future disease-risk forecasting.
-
-### 3. Hybrid Risk Prediction
+### 2. Hybrid Risk Prediction
 
 The combined architecture aims to leverage:
 
@@ -224,7 +214,6 @@ flowchart TD
     E --> F[Mumbai Ward-Level Dataset]
 
     F --> G[STGNN - Spatial Analysis]
-    F --> H[Spatio-Temporal Transformer]
 
     G --> I[Hybrid Risk Prediction]
     H --> I

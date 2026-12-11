@@ -32,14 +32,7 @@ export const MODELS: RiskModelAdapter[] = [
     description: "Graph convolution over the 24-ward adjacency graph to capture spill-over between neighbours.",
     predict: notConnected("STGNN"),
   },
-  {
-    id: "transformer",
-    name: "Spatio-Temporal Transformer",
-    status: "planned",
-    endpoint: "/api/models/transformer/predict",
-    description: "Self-attention over 24 months of ward history for seasonal and lagged effects.",
-    predict: notConnected("Spatio-Temporal Transformer"),
-  },
+
   {
     id: "hybrid",
     name: "Hybrid STGNN + Transformer",

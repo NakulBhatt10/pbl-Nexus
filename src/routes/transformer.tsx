@@ -8,10 +8,6 @@ import type { Disease } from "@/lib/nexus/risk";
 import { fmt1, fmtInt } from "@/lib/nexus/format";
 import { pageHead } from "@/lib/nexus/seo";
 
-export const Route = createFileRoute("/transformer")({
-  head: () => pageHead("Spatio-temporal transformer", "Temporal pattern analysis and six-month cholera and typhoid forecasts for Mumbai wards."),
-  component: TransformerPage,
-});
 
 function TransformerPage() {
   const [ward, setWard] = useState("city");
@@ -27,18 +23,8 @@ function TransformerPage() {
 
   return (
     <Page>
-      <PageHeader
-        eyebrow="AI models · temporal"
-        title="Spatio-temporal transformer"
-        description="Self-attention lets the model look back across two years of ward history and weigh the months that resemble what's coming — last year's same season, recent contamination spikes, the start of a water cut."
-        actions={
-          <>
-            <WardSelect value={ward} onChange={setWard} includeCity />
-            <Segmented value={disease} onChange={setDisease} options={[{ value: "typhoid", label: "Typhoid" }, { value: "cholera", label: "Cholera" }]} />
-            <Segmented value={horizon} onChange={setHorizon} options={[{ value: "3", label: "3 mo" }, { value: "6", label: "6 mo" }]} />
-          </>
-        }
-      />
+
+
       <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
         <Stat label={`Forecast cases, next ${horizon} months`} value={fmtInt(total)} sub={ward === "city" ? "All Mumbai" : `Ward ${ward}`} />
         <Stat label="Next month" value={fmtInt(future[0]?.forecast ?? 0)} sub={`90% range ${fmtInt(future[0]?.lo ?? 0)}–${fmtInt(future[0]?.hi ?? 0)}`} />

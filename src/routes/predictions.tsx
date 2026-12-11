@@ -88,7 +88,7 @@ function Predictions() {
         <Link to="/explainable-ai" className="text-primary underline-offset-4 hover:underline">See why each ward scored this way →</Link>
         <Link to="/notifications" className="text-primary underline-offset-4 hover:underline">Set alert thresholds →</Link>
       </div>
-      <SimNote className="mt-6">Predictions come from the interpretable baseline scorer running on simulated data. The STGNN and Spatio-Temporal Transformer are the planned production models and are not trained yet.</SimNote>
+      <SimNote className="mt-6">Predictions come from the interpretable baseline scorer running on simulated data. The STGNN and are the planned production models and are not trained yet.</SimNote>
     </Page>
   );
 }
