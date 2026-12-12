@@ -1,0 +1,95 @@
+source,location,yield_mld,owner,treatment_plant,note,data_source
+Tulsi,inside Mumbai,14,BMC,Tulsi,,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data)"
+Vihar,inside Mumbai,100,BMC,Vihar,,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data)"
+Tansa,outside Mumbai,448,BMC,Bhandup Complex,,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data)"
+Modak Sagar + Upper Vaitarna + Middle Vaitarna,outside Mumbai,1769,Govt of Maharashtra / BMC,Bhandup Complex,yield reported combined for the three,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data)"
+Bhatsa,outside Mumbai,2039,Govt of Maharashtra,Bhandup Complex and Panjrapur,largest source,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data)"
+TOTAL yield,,4370,,,"enroute losses 395 MLD; supplied 3,975 MLD; demand 4,664 MLD; gap 689 MLD (15%)","Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data)"
+Treatment plant capacity,,2810,BMC,Bhandup Complex,"Panjrapur: 1,365 MLD; sources ~138 km away on average; 27 service reservoirs","Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data)"
+Treatment plant capacity,,1365,BMC,Panjrapur,,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data)"
+date,lake,pct_useful_storage,stock_ml,catchment_rain_24h_mm,note,source
+2026-08-09,ALL SEVEN LAKES,95.97,1389075,,"total useful capacity 14,47,363 ML",Free Press Journal reports of BMC Hydraulic Engineer data (date from article/image date)
+2026-08-17,ALL SEVEN LAKES,92.16,,,"total useful capacity 14,47,363 ML",Free Press Journal reports of BMC Hydraulic Engineer data (date from article/image date)
+2026-08-17,Vihar,100,27698,,,Free Press Journal reports of BMC Hydraulic Engineer data (date from article/image date)
+2026-08-17,Modak Sagar,100,128925,,,Free Press Journal reports of BMC Hydraulic Engineer data (date from article/image date)
+2026-08-17,Tansa,98.45,,,,Free Press Journal reports of BMC Hydraulic Engineer data (date from article/image date)
+2026-08-17,Middle Vaitarna,97.68,,,,Free Press Journal reports of BMC Hydraulic Engstation,category,year,bod_min_mgl,bod_max_mgl,faecal_coliform_min_mpn100ml,faecal_coliform_max_mpn100ml,source
+Bhatsa U/S Satnel (source),source,2023,1,4,2,34,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Bhatsa D/S Satnel (source),source,2023,1,4,2,22,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Bhatsa D/S Pise Dam (source),source,2023,1,4.4,2,8,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+"Tansa, Dakewali (source)",source,2023,1,4,2,17,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+"Vaitarna, Gandhare (source)",source,2023,1,4,2,21,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Sea Nariman Point,outlet,2019,,20,,17000,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Sea Nariman Point,outlet,2020,,,,,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Sea Nariman Point,outlet,2021,,18,,920,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Sea Nariman Point,outlet,2022,,14,,920,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Sea Nariman Point,outlet,2023,7,15.5,170,920,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Sea Malabar Hill,outlet,2019,,15,,1600,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Sea Malabar Hill,outlet,2020,,,,,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Sea Malabar Hill,outlet,2021,,17,,540,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Sea Malabar Hill,outlet,2022,,14,,920,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Sea Malabar Hill,outlet,2023,7,18,240,1600,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Sea Haji Ali,outlet,2019,,16,,1600,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Sea Haji Ali,outlet,2020,,,,,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Sea Haji Ali,outlet,2021,,17,,540,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Sea Haji Ali,outlet,2022,,14,,920,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Sea Haji Ali,outlet,2023,7,14,350,1600,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Sea Shivaji Park,outlet,2019,,45,,1600,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Sea Shivaji Park,outlet,2020,,,,,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Sea Shivaji Park,outlet,2021,,16,,920,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Sea Shivaji Park,outlet,2022,,13,,920,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Sea Shivaji Park,outlet,2023,6,24,110,920,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Juhu Beach,outlet,2019,,14,,1600,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Juhu Beach,outlet,2020,,,,,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Juhu Beach,outlet,2021,,40,,540,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Juhu Beach,outlet,2022,,14,,1600,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Juhu Beach,outlet,2023,8,16,23,920,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Gateway of India,outlet,2019,,16,,1600,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Gateway of India,outlet,2020,,,,,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Gateway of India,outlet,2021,,18,,920,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Gateway of India,outlet,2022,,14,,1600,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Gateway of India,outlet,2023,7,16,79,1600,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Charni Road Choupathy,outlet,2019,,17,,1600,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Charni Road Choupathy,outlet,2020,,,,,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Charni Road Choupathy,outlet,2021,,17,,540,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Charni Road Choupathy,outlet,2022,,14,,1600,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Charni Road Choupathy,outlet,2023,6,18,140,1600,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Worli Sea Face,outlet,2019,,16,,920,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Worli Sea Face,outlet,2020,,,,,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Worli Sea Face,outlet,2021,,17,,540,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Worli Sea Face,outlet,2022,,13,,540,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Worli Sea Face,outlet,2023,6,20,22,920,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Versova Beach,outlet,2019,,14,,1600,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Versova Beach,outlet,2020,,,,,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Versova Beach,outlet,2021,,18,,920,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Versova Beach,outlet,2022,,14,,540,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Versova Beach,outlet,2023,6,16,46,1600,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Mithi River,outlet,2019,,50,,3500,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Mithi River,outlet,2020,,54,,92000,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Mithi River,outlet,2021,,45,,17000,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Mithi River,outlet,2022,,80,,5400,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Mithi River,outlet,2023,1,210,1700,540000,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Mahim Creek,outlet,2019,,50,,920,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Mahim Creek,outlet,2020,,,,,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Mahim Creek,outlet,2021,,17,,540,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Mahim Creek,outlet,2022,,14,,540,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+Mahim Creek,outlet,2023,7,28,26,920,"Praja Foundation, Status of Civic Issues in Mumbai (BMC ESR 2023-24 / RTI data) (CPCB NWMP data)"
+ineer data (date from article/image date)
+2026-08-17,Upper Vaitarna,84.51,,,,Free Press Journal reports of BMC Hydraulic Engineer data (date from article/image date)
+2026-08-17,Bhatsa,89.89,,,,Free Press Journal reports of BMC Hydraulic Engineer data (date from article/image date)
+2026-09-11,ALL SEVEN LAKES,96.41,,,"total useful capacity 14,47,363 ML",Free Press Journal reports of BMC Hydraulic Engineer data (date from article/image date)
+2026-09-11,Vihar,100,,0,,Free Press Journal reports of BMC Hydraulic Engineer data (date from article/image date)
+2026-09-11,Modak Sagar,99.88,,0,,Free Press Journal reports of BMC Hydraulic Engineer data (date from article/image date)
+2026-09-11,Upper Vaitarna,92.35,,4,,Free Press Journal reports of BMC Hydraulic Engineer data (date from article/image date)
+2026-09-11,Tansa,98.61,,5,,Free Press Journal reports of BMC Hydraulic Engineer data (date from article/image date)
+2026-09-11,Middle Vaitarna,95.73,,0,,Free Press Journal reports of BMC Hydraulic Engineer data (date from article/image date)
+2026-09-11,Bhatsa,,,0,,Free Press Journal reports of BMC Hydraulic Engineer data (date from article/image date)
+2026-09-11,Tulsi,,,4,,Free Press Journal reports of BMC Hydraulic Engineer data (date from article/image date)
+2026-09-12,ALL SEVEN LAKES,97.72,1414395,,"total useful capacity 14,47,363 ML",Free Press Journal reports of BMC Hydraulic Engineer data (date from article/image date)
+2026-09-12,Vihar,100,,20,,Free Press Journal reports of BMC Hydraulic Engineer data (date from article/image date)
+2026-09-12,Bhatsa,99.27,,5,,Free Press Journal reports of BMC Hydraulic Engineer data (date from article/image date)
+2026-09-12,Middle Vaitarna,99.16,,7,,Free Press Journal reports of BMC Hydraulic Engineer data (date from article/image date)
+2026-09-12,Modak Sagar,90.44,,5,,Free Press Journal reports of BMC Hydraulic Engineer data (date from article/image date)
+2026-09-12,Upper Vaitarna,94.48,,11,,Free Press Journal reports of BMC Hydraulic Engineer data (date from article/image date)
+2026-09-12,Tansa,,,11,,Free Press Journal reports of BMC Hydraulic Engineer data (date from article/image date)
+2026-09-12,Tulsi,,,8,,Free Press Journal reports of BMC Hydraulic Engineer data (date from article/image date)
